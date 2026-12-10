@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hello%2C+welcome+to+my+profile+%F0%9F%91%8B;AI+Student+%40+SAKEC;Student+Developer;Exploring+Machine+Learning+%26+Software+Development)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hello%2C+welcome+to+my+profile+%F0%9F%91%8B;AI+Student+%40+SAKEC;Student+Developer;Exploring+Machine+Learning+%26+Software+Development;Frontend%3A+HTML%2C+CSS%2C+JavaScript%2C+React;Java+and+Python+Developer)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,14 +10,18 @@
 
 - 🎓 Artificial Intelligence (AI) student at **Shah & Anchor Kutchhi Engineering College (SAKEC)**, Mumbai
 - 💻 Student developer exploring **machine learning** and **software development**
+- 🚀 Building web apps with **React** and learning to bring **AI** into them
 - 📍 Based in **Mumbai, India**
 
 ## 🛠️ Tech stack
 
-Currently learning: **Python** and **machine learning**.
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Skills](https://skillicons.dev/icons?i=html,css,js,react,java,python,git,github)
+
+Currently exploring: machine learning and AI
+
+</div>
 
 ## 📊 GitHub stats
 
