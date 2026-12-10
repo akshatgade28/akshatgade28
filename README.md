@@ -27,10 +27,6 @@ Currently exploring: machine learning and AI
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akshatgade28&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshatgade28&layout=compact&theme=radical&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=akshatgade28&theme=radical&hide_border=true)
 
 </div>
