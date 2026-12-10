@@ -1,16 +1,40 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**akshatgade28/akshatgade28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hello%2C+welcome+to+my+profile+%F0%9F%91%8B;AI+Student+%40+SAKEC;Student+Developer;Exploring+Machine+Learning+%26+Software+Development)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👋 About me
+
+- 🎓 Artificial Intelligence (AI) student at **Shah & Anchor Kutchhi Engineering College (SAKEC)**, Mumbai
+- 💻 Student developer exploring **machine learning** and **software development**
+- 📍 Based in **Mumbai, India**
+
+## 🛠️ Tech stack
+
+Currently learning: **Python** and **machine learning**.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+## 📊 GitHub stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akshatgade28&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshatgade28&layout=compact&theme=radical&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=akshatgade28&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+✨ Thanks for stopping by — feel free to explore my profile!
+
+</div>
